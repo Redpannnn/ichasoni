@@ -9,37 +9,37 @@
  */
 
 const CDN =
-  "https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/CELESTIAL-BLUE";
+  "https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/ICHA-SONI-9-MEI-2027";
 const RAW =
-  "https://raw.githubusercontent.com/Redpannnn/aset-memoraa/main/CELESTIAL-BLUE";
+  "https://raw.githubusercontent.com/Redpannnn/aset-memoraa/main/ICHA-SONI-9-MEI-2027";
 
 const CDN_G = "https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main";
 const RAW_G = "https://raw.githubusercontent.com/Redpannnn/aset-memoraa/main";
 
 export const ASSET = {
   /** Slide 1 — cover amplop (VIDEO) */
-  cover: [`${CDN}/SLIDE1.mp4`, `${RAW}/SLIDE1.mp4`],
+  cover: [`${CDN}/OPENING.mp4`, `${RAW}/OPENING.mp4`],
 
   /** Slide 2 — video pembuka (otomatis jalan + musik nyala saat OPEN) */
-  hero: [`${CDN}/SLIDE2.mp4`, `${RAW}/SLIDE2.mp4`],
+  hero: [`${CDN}/VIDEO.mp4`, `${RAW}/VIDEO.mp4`],
 
   /** Slide 3 — gambar */
-  slide3: [`${CDN}/SLIDE3.jpg`, `${RAW}/SLIDE3.jpg`],
+  slide3: [`${CDN}/PRAY.webp`, `${RAW}/PRAY.webp`],
 
   /** Slide 4 — The Groom & The Bride */
-  slide4: [`${CDN}/SLIDE4.jpg`, `${RAW}/SLIDE4.jpg`],
+  slide4: [`${CDN}/COUPLE.webp`, `${RAW}/COUPLE.webp`],
 
   /** Slide 5 — Counting Days (countdown dioverlay di kotak atas) */
-  slide5: [`${CDN}/SLIDE5.jpg`, `${RAW}/SLIDE5.jpg`],
+  slide5: [`${CDN}/COUNTDOWN.webp`, `${RAW}/COUNTDOWN.webp`],
 
   /** Slide 6 — The Wedding (akad & resepsi + tombol maps) */
-  slide6: [`${CDN}/SLIDE6.jpg`, `${RAW}/SLIDE6.jpg`],
+  slide6: [`${CDN}/EVENT.webp`, `${RAW}/EVENT.webp`],
 
   /** Wallpaper slide Galery-Gift & RSVP */
-  bg: [`${CDN}/BG.jpg`, `${RAW}/BG.jpg`],
+  bg: [`${CDN}/BG.webp`, `${RAW}/BG.webp`],
 
   /** Slide 9 — penutup */
-  closing: [`${CDN}/CLOSING.jpg`, `${RAW}/CLOSING.jpg`],
+  closing: [`${CDN}/CLOSING.webp`, `${RAW}/CLOSING.webp`],
 
   /**
    * GANTI DI SINI — link musik latar (mulai otomatis saat tamu tekan OPEN).
@@ -62,27 +62,27 @@ export const ASSET = {
 } as const;
 
 export const WEDDING = {
-  couple: "Maestro & Farida",
-  groomFull: "Maestro Ade Pratama",
-  brideFull: "Farida Septiani",
+  couple: "Icha & Soni",
+  groomFull: "Soni Rahma Mubarok",
+  brideFull: "Anis Siti Latipah",
 
   /** Target countdown (Slide 5) — 10 Juli 2027, pukul 08.00 WIB */
   akad: {
-    dateISO: "2027-07-10T08:00:00+07:00",
-    dateLabel: "Sabtu, 10 Juli 2027",
+    dateISO: "2027-05-09T08:00:00+07:00",
+    dateLabel: "Minggu, 9 Mei 2027",
     timeLabel: "Pukul 08.00 - 09.00",
     venue: "Rumah Mempelai Wanita",
     address:
-      "Jl. Supriyadi, RT 10, RW 02, Ds. Margoagung, Kec. Sumberrejo, Kab. Bojonegoro, Jawa Timur",
+      "Kp. Panembong Kulon, RT 003 / RW 006, Rajapolah, Tasikmalaya",
     /** GANTI: link Google Maps akad (sementara maps bebas) */
     mapsUrl: "https://maps.google.com/?q=Bojonegoro",
   },
   resepsi: {
-    dateLabel: "Sabtu, 10 Juli 2027",
-    timeLabel: "Pukul 08.00 - 09.00",
+    dateLabel: "Minggu, 9 Mei 2027",
+    timeLabel: "Pukul 10.00 - Selesai",
     venue: "Rumah Mempelai Wanita",
     address:
-      "Jl. Supriyadi, RT 10, RW 02, Ds. Margoagung, Kec. Sumberrejo, Kab. Bojonegoro, Jawa Timur",
+      "Kp. Panembong Kulon, RT 003 / RW 006, Rajapolah, Tasikmalaya",
     /** GANTI: link Google Maps resepsi (sementara maps bebas) */
     mapsUrl: "https://maps.google.com/?q=Bojonegoro",
   },
@@ -150,8 +150,9 @@ export const MAPS_BUTTONS = [
  * Kalau array dikosongkan [], kartu hadiah otomatis disembunyikan.
  */
 export const GIFTS: { bank: string; account: string; holder: string }[] = [
-  { bank: "BCA", account: "0000000000", holder: "Maestro Ade Pratama" },
-  { bank: "DANA", account: "0000000000", holder: "Farida Septiani" },
+  { bank: "BCA", account: "2080856027", holder: "Anis Siti Latipah" },
+  { bank: "BCA", account: "2080674361", holder: "Soni Rahma Mubarok" },
+  { bank: "KADO FISIK", account: "Kp. Panembong Kulon, RT 003 / RW 006, Rajapolah, Tasikmalaya", holder: "Anis Siti Latipah" },
 ];
 
 /** Alamat kirim kado fisik (opsional). Kosongkan "" untuk sembunyikan kartu. */
