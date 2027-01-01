@@ -35,10 +35,10 @@ export const ASSET = {
   /** Slide 6 — The Wedding (akad & resepsi + tombol maps) */
   slide6: [`${CDN}/EVENT.webp`, `${RAW}/EVENT.webp`],
 
-  /** Wallpaper slide Galery-Gift & RSVP */
+  /** Wallpaper slide Our Story, Galery-Gift & RSVP */
   bg: [`${CDN}/BG.webp`, `${RAW}/BG.webp`],
 
-  /** Slide 9 — penutup */
+  /** Slide 10 — penutup */
   closing: [`${CDN}/CLOSING.webp`, `${RAW}/CLOSING.webp`],
 
   /**
@@ -51,7 +51,7 @@ export const ASSET = {
     `${RAW_G}/ARIF-LATHIFA/ramysabry.mp3`,
   ],
 
-  /** Slide 7 — foto galeri (Maestro-Septi). Tambah/hapus bebas. */
+  /** Slide 8 — foto galeri (Maestro-Septi). Tambah/hapus bebas. */
   gallery: [
     [`${CDN_G}/Maestro-Septi/5.jpg`, `${RAW_G}/Maestro-Septi/5.jpg`],
     [`${CDN_G}/Maestro-Septi/6.jpg`, `${RAW_G}/Maestro-Septi/6.jpg`],
@@ -157,3 +157,33 @@ export const GIFTS: { bank: string; account: string; holder: string }[] = [
 
 /** Alamat kirim kado fisik (opsional). Kosongkan "" untuk sembunyikan kartu. */
 export const GIFT_ADDRESS = "";
+
+/**
+ * Slide 7 — Our Story (wallpaper BG.webp).
+ * Linimasa perjalanan cinta: Awal Cerita → Lamaran → Pernikahan.
+ *   title / subtitle → judul & subjudul slide (kosongkan "" untuk sembunyikan)
+ *   items            → tiap tahap (judul + isi). Tambah/edit bebas;
+ *                      kalau dikosongkan [], slide-nya otomatis disembunyikan.
+ */
+export const STORY: {
+  title: string;
+  subtitle: string;
+  items: { title: string; text: string }[];
+} = {
+  title: "Our Story",
+  subtitle: "Perjalanan cinta kami hingga hari yang bahagia",
+  items: [
+    {
+      title: "Awal Cerita",
+      text: "Berawal dari pertemuan sederhana, kami saling mengenal dan mulai berbagi banyak cerita. Tanpa disadari, kebersamaan itu tumbuh menjadi rasa nyaman yang semakin kuat dari hari ke hari.",
+    },
+    {
+      title: "Lamaran",
+      text: "Dengan niat yang tulus dan restu keluarga, kami memutuskan untuk melangkah ke tahap yang lebih serius. Momen lamaran menjadi awal dari perjalanan baru yang penuh harapan dan doa baik.",
+    },
+    {
+      title: "Pernikahan",
+      text: "Kini kami sampai pada hari yang kami nantikan, hari di mana dua hati dipersatukan dalam ikatan suci pernikahan. Semoga langkah ini menjadi awal kehidupan baru yang penuh cinta, kebahagiaan, dan keberkahan.",
+    },
+  ],
+};
