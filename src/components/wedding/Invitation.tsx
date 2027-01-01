@@ -11,6 +11,7 @@ import CountdownSlide from "./CountdownSlide";
 import EventsSlide from "./EventsSlide";
 import GiftGallerySlide from "./GiftGallerySlide";
 import RsvpSlide from "./RsvpSlide";
+import StorySlide from "./StorySlide";
 
 /**
  * Alur undangan:
@@ -22,9 +23,10 @@ import RsvpSlide from "./RsvpSlide";
  *   Slide 4  : The Groom & The Bride (SLIDE4.jpg)
  *   Slide 5  : Counting Days + countdown ke 10 Juli 2027 (SLIDE5.jpg)
  *   Slide 6  : Akad & Resepsi + tombol maps (SLIDE6.jpg)
- *   Slide 7  : Galery & Gift (wallpaper BG.jpg)
- *   Slide 8  : RSVP (wallpaper BG.jpg)
- *   Slide 9  : Penutup (CLOSING.jpg)
+ *   Slide 7  : Our Story — Awal Cerita → Lamaran → Pernikahan (wallpaper BG.webp)
+ *   Slide 8  : Galery & Gift (wallpaper BG.webp)
+ *   Slide 9  : RSVP (wallpaper BG.webp)
+ *   Slide 10 : Penutup (CLOSING.webp)
  */
 export default function Invitation() {
   const searchParams = useSearchParams();
@@ -165,13 +167,16 @@ export default function Invitation() {
           {/* Slide 6 — Akad & Resepsi + tombol maps */}
           <EventsSlide />
 
-          {/* Slide 7 — Galery & Gift */}
+          {/* Slide 7 — Our Story (Awal Cerita → Lamaran → Pernikahan) */}
+          <StorySlide />
+
+          {/* Slide 8 — Galery & Gift */}
           <GiftGallerySlide />
 
-          {/* Slide 8 — RSVP */}
+          {/* Slide 9 — RSVP */}
           <RsvpSlide guestName={guestName} />
 
-          {/* Slide 9 — Penutup */}
+          {/* Slide 10 — Penutup */}
           <ImageSlide
             srcs={ASSET.closing}
             alt="Penutup — terima kasih Maestro & Farida"
